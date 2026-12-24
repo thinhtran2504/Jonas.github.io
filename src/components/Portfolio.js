@@ -46,28 +46,17 @@ const workExperiences = [
   {
     role: "SENIOR GAME DESIGNER",
     company: "D2M Studio",
+    logo: d2m,
     date: "Aug 2025 – Present",
     desc: "Contributing across the full game lifecycle, from idea development and prototyping to production, launch, and live operations.",
-    bullets: [
-      "Design and iterate on mobile puzzle gameplay: game logic, player flows, wireframes, and design documentation in Unity and Google Sheets.",
-      "Create UI/UX designs and user flows in Figma, working closely with artists and developers.",
-      "Set up player event tracking and Remote Config in Firebase, and review player data to improve the experience.",
-      "Design events, content, and levels to improve retention and engagement.",
-      "Research top-chart games and market trends to generate and evaluate new game concepts.",
-      "Use AI tools (Claude) for rapid prototyping, documentation, and testing gameplay ideas.",
-    ],
-  },
+   },
   {
     role: "PRODUCT OWNER ACTING GAME DESIGN",
     company: "Gaia Game Studio",
     logo: gaiaLogo,
     date: "Jan 2023 – Apr 2025",
     desc: "Owned and executed end-to-end product roadmap leveraging player feedback and behavioral data. Led full game design process from concept to launch, tailored for US/EU mobile markets. Designed meta-game systems, live events, and monetization mechanics with continuous optimization.",
-    bullets: [
-      "Led complete game design cycle from ideation to global mobile launch targeting US/EU markets.",
-      "Authored comprehensive Game Design Documents (GDDs), feature specs, economy design, and UX flows.",
-      "Contributed to Makeup Artist (20M+ installs); product improvements helped increase key metrics by over 30%.",
-    ],
+ 
   },
   {
     role: "LEAD OF GAME",
