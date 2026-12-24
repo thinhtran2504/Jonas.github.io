@@ -1,6 +1,7 @@
 import React from "react";
 import { motion } from "framer-motion";
 import moliLogo from "../assets/images/moli.jpg";
+import d2m from "../assets/images/d2m.webp";
 import gaiaLogo from "../assets/images/logagai.png";
 import bluestackLogo from "../assets/images/BlueStacks.png";
 import makeupImg from "../assets/images/makeup.webp";
