@@ -24,18 +24,39 @@ const itemVariants = {
 };
 const greeting = {
   username: "Jonas Tran",
-  title: "Hi, I'm Jonas, I'm a Game Designer and PO",
+  title: "Jonas Tran – Senior Game Designer | Product Owner",
   subTitle:
-    "Crafting retention-first gameplay for the next generation of mobile players 🚀",
+    "Producing mobile games from first concept to launch and live ops 🚀",
+  highlight: "Contributed to Makeup Artist, which reached more than 20 million installs.",
   resumeLink:
-    "https://drive.google.com/file/d/14rXm4reaL6w9DYMrWQYiAnKRIxp-kpDn/view?usp=sharing",
+    "https://drive.google.com/file/d/1uqNIm8hXTiJxjh3NdmyaCFPm0ZjD95wN/view?usp=sharing",
 };
 const skills = [
-  "Mobile F2P Game Design",
-  "GDD & Feature Specification Documentation",
-  "KPI & Behavioral Data Analysis (LTV, ARPU, Retention)",
+  "Product Vision, Roadmap & Feature Prioritization",
+  "End-to-End Game Production: Ideation, Prototyping, Launch & Live Ops",
+  "Scope, Milestone & Risk Management",
+  "Cross-functional Leadership: Design, Art, Engineering, Data & External Partners",
+  "Player & Market Research across Multiple Genres",
+  "Data-Driven Decisions: Playtests, A/B Testing, Retention, ARPU & LTV",
+  "Game Design, Economy, Meta Systems & Monetization",
+  "GDDs, Feature Specs & Production Documentation",
+  "AI-Assisted Workflow: Prototyping, Documentation & Iteration",
 ];
 const workExperiences = [
+  {
+    role: "SENIOR GAME DESIGNER",
+    company: "D2M Studio",
+    date: "Aug 2025 – Present",
+    desc: "Contributing across the full game lifecycle, from idea development and prototyping to production, launch, and live operations.",
+    bullets: [
+      "Design and iterate on mobile puzzle gameplay: game logic, player flows, wireframes, and design documentation in Unity and Google Sheets.",
+      "Create UI/UX designs and user flows in Figma, working closely with artists and developers.",
+      "Set up player event tracking and Remote Config in Firebase, and review player data to improve the experience.",
+      "Design events, content, and levels to improve retention and engagement.",
+      "Research top-chart games and market trends to generate and evaluate new game concepts.",
+      "Use AI tools (Claude) for rapid prototyping, documentation, and testing gameplay ideas.",
+    ],
+  },
   {
     role: "PRODUCT OWNER ACTING GAME DESIGN",
     company: "Gaia Game Studio",
@@ -45,6 +66,7 @@ const workExperiences = [
     bullets: [
       "Led complete game design cycle from ideation to global mobile launch targeting US/EU markets.",
       "Authored comprehensive Game Design Documents (GDDs), feature specs, economy design, and UX flows.",
+      "Contributed to Makeup Artist (20M+ installs); product improvements helped increase key metrics by over 30%.",
     ],
   },
   {
@@ -56,17 +78,34 @@ const workExperiences = [
   },
   {
     role: "PRODUCT OPERATIONS MANAGER",
-    company: "Bluestack",
+    company: "BlueStacks",
     logo: bluestackLogo,
     date: "Jul 2017 – Mar 2018",
     desc: "Analyzed market and user data to identify growth opportunities, collaborated with Vietnamese game publishers on user acquisition campaigns, and coordinated between local publishers and Indian dev teams to optimize app performance.",
   },
+  {
+    role: "PROJECT MANAGER",
+    company: "MobGame PTE., LTD",
+    date: "Mar 2016 – Mar 2017",
+    desc: "Prepared product launch plans, timelines, and weekly and monthly KPI plans, and coordinated design, localization, content, QA, and customer service teams.",
+    bullets: [
+      "Tested games, documented bugs, and shared bug reports with publishing partners.",
+      "Managed community collaborators and handled user inquiries through fan pages and ticketing systems.",
+    ],
+  },
 ];
 const projects = [
+  {
+    name: "Block Slide: Color Challenge",
+    link: "https://play.google.com/store/apps/details?id=com.fc.dm.block.slide.color.puzzle",
+    img: "https://play-lh.googleusercontent.com/9u9Zj71ucH4qz3MrYng1sa5EMY4BD4IuyJsBA47i3La8PiRLpdQmGwNEgV9xxgJAbtDMfpaBt18gAOaiRbpqFw=w240-h480",
+    desc: "Senior Game Designer at D2M Studio. Puzzle game where players slide colored blocks into doors of the same color, with hundreds of levels and new obstacles as difficulty rises.",
+  },
   {
     name: "Makeover Artist: Makeup Games",
     link: "https://play.google.com/store/apps/details?id=com.makeup.artist.makeover.beauty.diy.stylist&hl=en",
     img: makeupImg,
+    desc: "20M+ installs. Product improvements helped increase key metrics by over 30%.",
     doc: docMakeup,
   },
   {
@@ -118,6 +157,13 @@ export default function Portfolio() {
         style={{ fontSize: 18, marginTop: 10, color: "#555" }}
       >
         {greeting.subTitle}
+      </motion.p>
+      <motion.p
+        variants={itemVariants}
+        custom={1}
+        style={{ fontSize: 16, fontWeight: "bold", color: "#333" }}
+      >
+        🏆 {greeting.highlight}
       </motion.p>
       {greeting.resumeLink && (
         <motion.a
@@ -191,18 +237,20 @@ export default function Portfolio() {
           }}
         >
           <div style={{ display: "flex", alignItems: "center", marginBottom: 6 }}>
-            <img
-              src={job.logo}
-              alt={`${job.company} logo`}
-              style={{
-                width: 40,
-                height: 40,
-                objectFit: "contain",
-                marginRight: 12,
-                borderRadius: 4,
-                border: "1px solid #ddd",
-              }}
-            />
+            {job.logo && (
+              <img
+                src={job.logo}
+                alt={`${job.company} logo`}
+                style={{
+                  width: 40,
+                  height: 40,
+                  objectFit: "contain",
+                  marginRight: 12,
+                  borderRadius: 4,
+                  border: "1px solid #ddd",
+                }}
+              />
+            )}
             <h3 style={{ marginBottom: 2, fontWeight: "600" }}>
               {job.role} -{" "}
               <span style={{ fontStyle: "italic", color: "#555" }}>{job.company}</span>
@@ -276,16 +324,19 @@ export default function Portfolio() {
               />
               {project.name}
             </a>
-            <img
-              src={project.doc}
-              alt={`GDD for ${project.name}`}
-              style={{
-                marginTop: 10,
-                maxWidth: "100%",
-                borderRadius: 8,
-                border: "1px solid #ccc",
-              }}
-            />
+            {project.desc && <p style={{ margin: 0 }}>{project.desc}</p>}
+            {project.doc && (
+              <img
+                src={project.doc}
+                alt={`GDD for ${project.name}`}
+                style={{
+                  marginTop: 10,
+                  maxWidth: "100%",
+                  borderRadius: 8,
+                  border: "1px solid #ccc",
+                }}
+              />
+            )}
           </motion.div>
         ))}
       </div>
