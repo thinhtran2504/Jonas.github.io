@@ -99,7 +99,7 @@ const projects = [
     name: "Block Slide: Color Challenge",
     link: "https://play.google.com/store/apps/details?id=com.fc.dm.block.slide.color.puzzle",
     img: "https://play-lh.googleusercontent.com/9u9Zj71ucH4qz3MrYng1sa5EMY4BD4IuyJsBA47i3La8PiRLpdQmGwNEgV9xxgJAbtDMfpaBt18gAOaiRbpqFw=w240-h480",
-    desc: "Senior Game Designer at D2M Studio. Puzzle game where players slide colored blocks into doors of the same color, with hundreds of levels and new obstacles as difficulty rises.",
+    desc: "Puzzle game where players slide colored blocks into doors of the same color, with hundreds of levels and new obstacles as difficulty rises.",
   },
   {
     name: "Makeover Artist: Makeup Games",
